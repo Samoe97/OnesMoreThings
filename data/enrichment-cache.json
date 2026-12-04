@@ -46409,5 +46409,60 @@
    "official": "https://www.gentlegiantgames.com/"
   },
   "score": 2
- }
+ },
+ "v211|a fatal grace the cruellest month||book|louise penny": null,
+ "v211|a fatal grace the cruellest month|||louise penny": null,
+ "v211|thoughts and prayers|2025||": {
+  "type": "movie",
+  "matchedTitle": "Thoughts & Prayers",
+  "year": 2025,
+  "summary": "In a dystopic America, children are taught how to prepare for school shootings through elaborate drills. Yet what are intended as self-defense mechanisms are themselves deeply traumatic for students, parents, educators, and entire communities.",
+  "tagline": "Is the new normal... normal?",
+  "image": "https://image.tmdb.org/t/p/w500/y9GzO4jCjpurBWvgGp6clqdSK1G.jpg",
+  "ids": {
+   "tmdb": 1559760
+  },
+  "meta": [
+   [
+    "Director",
+    "Zackary Canepari, Jessica Dimmock"
+   ],
+   [
+    "Studio",
+    "HBO Documentary Films, Tony Tina"
+   ],
+   [
+    "Genre",
+    "Documentary"
+   ],
+   [
+    "Released",
+    "November 12, 2025"
+   ],
+   [
+    "Runtime",
+    "1h 28m"
+   ],
+   [
+    "Rated",
+    "R"
+   ],
+   [
+    "Country",
+    "United States"
+   ],
+   [
+    "Language",
+    "English"
+   ]
+  ],
+  "links": {
+   "tmdb": "https://www.themoviedb.org/movie/1559760",
+   "imdb": "https://www.imdb.com/title/tt38633124/",
+   "official": "https://www.hbomax.com/movies/d5e6bc6a-db8f-46e9-ade7-71bf285dd886",
+   "letterboxd": "https://letterboxd.com/tmdb/1559760/"
+  },
+  "score": 2
+ },
+ "v211|nfl story|||": null
 }
