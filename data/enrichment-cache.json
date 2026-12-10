@@ -46464,5 +46464,75 @@
   },
   "score": 2
  },
- "v211|nfl story|||": null
+ "v211|nfl story|||": null,
+ "v211|purple rain 1984 prince s minneapolis a biography of sound and place||book|rashad shabazz": null,
+ "v211|purple rain 1984 prince s minneapolis a biography of sound and place|||rashad shabazz": null,
+ "v211|cupertino|||": {
+  "type": "tv",
+  "matchedTitle": "Cupertino",
+  "year": 2026,
+  "summary": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
+  "tagline": "The fight is real",
+  "image": "https://image.tmdb.org/t/p/w500/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+  "ids": {
+   "tmdb": 303630
+  },
+  "meta": [
+   [
+    "Created by",
+    "Robert King, Michelle King"
+   ],
+   [
+    "Network",
+    "CBS"
+   ],
+   [
+    "Starring",
+    "Mike Colter, Rachel Keller, Ella Stiller, Nik Dodani, Busy Philipps"
+   ],
+   [
+    "Genre",
+    "Drama"
+   ],
+   [
+    "Seasons",
+    "1 season, 11 episodes"
+   ],
+   [
+    "Status",
+    "Returning Series"
+   ],
+   [
+    "First aired",
+    "October 8, 2026"
+   ],
+   [
+    "Rated",
+    "TV-14"
+   ],
+   [
+    "Country",
+    "United States"
+   ],
+   [
+    "Language",
+    "English"
+   ],
+   [
+    "Studio",
+    "CBS Studios, King Size Productions"
+   ],
+   [
+    "Rating",
+    "6.0/10 (38 votes on TMDB)"
+   ]
+  ],
+  "links": {
+   "tmdb": "https://www.themoviedb.org/tv/303630",
+   "imdb": "https://www.imdb.com/title/tt33270224/",
+   "official": "https://www.cbs.com/shows/cupertino"
+  },
+  "score": 2
+ },
+ "v211|trump accounts|||": null
 }
